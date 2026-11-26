@@ -1,0 +1,21 @@
+{
+  "n": 90189,
+  "groups": {
+    "gate_40": 45489,
+    "gate_30": 44700
+  },
+  "retention_1": {
+    "gate_30": 0.4482,
+    "gate_40": 0.4423
+  },
+  "retention_1_pvalue": 0.0744,
+  "retention_7": {
+    "gate_30": 0.1902,
+    "gate_40": 0.182
+  },
+  "retention_7_pvalue": 0.0016,
+  "mean_gamerounds": {
+    "gate_30": 52.46,
+    "gate_40": 51.3
+  }
+}
